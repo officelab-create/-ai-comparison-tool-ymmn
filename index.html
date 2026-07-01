@@ -1,0 +1,423 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>伝統と革新の融合：老舗畳店営業が実践する「3大AI」超・使い分け術</title>
+    <meta name="description" content="創業1850年の老舗畳店営業が、ChatGPT、Gemini、Claudeをどのように実務で使い分け、劇的な業務効率化（スライド作成180分→30分など）と品質向上を実現したかを、初心者（経営者・スタッフ）向けに分かりやすく解説するガイド。">
+    
+    <!-- Google Fonts: Noto Serif JP (和モダン明朝) & Noto Sans JP (読みやすいゴシック) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@300;400;500;700&family=Noto+Serif+JP:wght@400;700;900&display=swap" rel="stylesheet">
+    
+    <!-- Lucide Icons (美しい線画アイコン) -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- 背景装飾（畳の織り目や和風の光をイメージしたグラデーションバックグラウンド） -->
+    <div class="bg-decor-grid"></div>
+    <div class="bg-decor-glow-1"></div>
+    <div class="bg-decor-glow-2"></div>
+
+    <!-- ヘッダー -->
+    <header class="main-header">
+        <div class="header-container">
+            <div class="brand-logo">
+                <span class="establishment">創業一八五〇年</span>
+                <span class="company-name">畳表・花ござ 全国卸 / 畳工事</span>
+            </div>
+            <nav class="header-nav">
+                <ul>
+                    <li><a href="#intro">はじめに</a></li>
+                    <li><a href="#comparison">3大AI比較</a></li>
+                    <li><a href="#roi">業務効率化(ROI)</a></li>
+                    <li><a href="#usecases">実践活用例</a></li>
+                    <li><a href="#diagnostic">AI適性診断</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <!-- ヒーローセクション -->
+        <section id="hero" class="hero-section">
+            <div class="hero-content">
+                <div class="hero-tag">
+                    <i data-lucide="sparkles"></i> 伝統工芸 × 最先端AIのリアル
+                </div>
+                <h1 class="hero-title">
+                    <span class="sub-title">170年以上の歴史を紡ぐ営業が明かす</span>
+                    <span class="main-title">ChatGPT・Gemini・Claude<br><em class="highlight">超実践・使い分け</em>ガイド</span>
+                </h1>
+                <p class="hero-lead">
+                    「AIって難しそう…」「どれを使えばいいか分からない」<br>
+                    そんな経営者様・スタッフの皆様へ。現役営業が毎日使って実証した、<br>
+                    <strong>「業務時間を劇的に減らし、提案の質を跳ね上げる」</strong>リアルなAI活用術を大公開します！
+                </p>
+                <div class="hero-cta-group">
+                    <a href="#comparison" class="btn btn-primary">
+                        <span>比較表を見る</span>
+                        <i data-lucide="arrow-right"></i>
+                    </a>
+                    <a href="#diagnostic" class="btn btn-secondary">
+                        <span>自分に合うAIを診断する</span>
+                        <i data-lucide="help-circle"></i>
+                    </a>
+                </div>
+            </div>
+            <div class="hero-badge-card">
+                <div class="badge-icon"><i data-lucide="trending-up"></i></div>
+                <div class="badge-text">
+                    <span class="badge-label">スライド作成時間</span>
+                    <span class="badge-value">180分 <span class="arrow">→</span> 30分</span>
+                    <span class="badge-sub">驚異の「83%時間削減」を達成！</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- はじめに / 営業メッセージ -->
+        <section id="intro" class="intro-section scroll-reveal">
+            <div class="section-container">
+                <div class="section-header text-center">
+                    <span class="section-subtitle">Introduction</span>
+                    <h2 class="section-title">なぜ、歴史ある畳店に「AI」が必要なのか？</h2>
+                </div>
+                <div class="intro-grid">
+                    <div class="intro-message-card">
+                        <h3>伝統を守るために、革新を取り入れる</h3>
+                        <p>
+                            私たち「畳表・花ござ・全国卸/畳工事」の仕事は、1850年の創業以来、脈々と受け継がれてきた伝統技術に支えられています。しかし、激変する現代社会において、伝統を守り続けるためには**「伝える力」と「働く効率」を高めること**が不可欠です。
+                        </p>
+                        <p>
+                            「時間がなくて新しい提案書が作れない…」「マニュアル作成が後回しになり、若手育成が進まない…」<br>
+                            そんな現場の悩みを、AIは一瞬で解決してくれます。
+                        </p>
+                        <div class="quote-box">
+                            <p><strong>「AIは人間の仕事を奪うものではありません。私たちが本当に大切にしたい『お客様と向き合う時間』や『ものづくりへのこだわり』を取り戻すための、最強の相棒なのです。」</strong></p>
+                            <span class="quote-author">—— 弊社 営業担当より</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 3大AI比較マトリクス -->
+        <section id="comparison" class="comparison-section scroll-reveal">
+            <div class="section-container">
+                <div class="section-header text-center">
+                    <span class="section-subtitle">The 3 Big AIs</span>
+                    <h2 class="section-title">初心者向け「3大AI」特徴＆使い分け一覧</h2>
+                    <p class="section-desc">ChatGPT、Gemini、Claude。どれも同じに見えますが、実はそれぞれ「性格（得意分野）」が全く異なります。</p>
+                </div>
+
+                <div class="table-container glass-panel">
+                    <table class="comparison-table">
+                        <thead>
+                            <tr>
+                                <th class="col-feature">特徴・得意分野</th>
+                                <th class="col-ai ai-chatgpt">
+                                    <div class="ai-header-content">
+                                        <span class="ai-badge color-chatgpt">ChatGPT</span>
+                                        <span class="ai-sub">頼れる万能な「編集者」</span>
+                                    </div>
+                                </th>
+                                <th class="col-ai ai-gemini">
+                                    <div class="ai-header-content">
+                                        <span class="ai-badge color-gemini">Gemini</span>
+                                        <span class="ai-sub">爆速で調べる「超優秀助手」</span>
+                                    </div>
+                                </th>
+                                <th class="col-ai ai-claude">
+                                    <div class="ai-header-content">
+                                        <span class="ai-badge color-claude">Claude</span>
+                                        <span class="ai-sub">頭脳明晰な「クリエイター」</span>
+                                    </div>
+                                </th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td class="label-td"><i data-lucide="award"></i> 最も得意なこと</td>
+                                <td><strong>文章の作成・対話・推敲</strong><br><span class="desc-sm">自然で丁寧な日本語を作るのが一番上手です。</span></td>
+                                <td><strong>リアルタイム情報収集・要約</strong><br><span class="desc-sm">Google検索と直結し、最新情報を集めるのが得意。</span></td>
+                                <td><strong>高度なロジック・スライド・開発</strong><br><span class="desc-sm">賢さが抜群で、複雑な設計やアプリ開発も可能。</span></td>
+                            </tr>
+                            <tr class="highlight-row">
+                                <td class="label-td"><i data-lucide="user-check"></i> 営業（私）のリアルな使い方</td>
+                                <td class="use-chatgpt">
+                                    <ul class="real-use-list">
+                                        <li><i data-lucide="check-circle-2"></i> <strong>提案書・企画書の台本作成</strong></li>
+                                        <li><i data-lucide="check-circle-2"></i> <strong>講習資料の構成案作成</strong></li>
+                                        <li><i data-lucide="check-circle-2"></i> <strong>メール文面のリチェック</strong></li>
+                                    </ul>
+                                </td>
+                                <td class="use-gemini">
+                                    <ul class="real-use-list">
+                                        <li><i data-lucide="check-circle-2"></i> <strong>他社競合・事例のリサーチ</strong></li>
+                                        <li><i data-lucide="check-circle-2"></i> <strong>商品の市場ニーズ調査</strong></li>
+                                        <li><i data-lucide="check-circle-2"></i> <strong>NotebookLMでの手順書・スライド化</strong></li>
+                                    </ul>
+                                </td>
+                                <td class="use-claude">
+                                    <ul class="real-use-list">
+                                        <li><i data-lucide="check-circle-2"></i> <strong>デザイン性の高いスライド作成</strong></li>
+                                        <li><i data-lucide="check-circle-2"></i> <strong>業務効率化アプリの自主開発</strong></li>
+                                        <li><i data-lucide="check-circle-2"></i> <strong>パソコンのフォルダ整理術提案</strong></li>
+                                    </ul>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td class="label-td"><i data-lucide="laugh"></i> 初心者へのおすすめ度</td>
+                                <td>
+                                    <div class="rating-stars"><i data-lucide="star" class="filled"></i><i data-lucide="star" class="filled"></i><i data-lucide="star" class="filled"></i><i data-lucide="star" class="filled"></i><i data-lucide="star" class="filled"></i></div>
+                                    <span class="desc-sm">会話のキャッチボールが最も自然で、最初に触るのに最適！</span>
+                                </td>
+                                <td>
+                                    <div class="rating-stars"><i data-lucide="star" class="filled"></i><i data-lucide="star" class="filled"></i><i data-lucide="star" class="filled"></i><i data-lucide="star" class="filled"></i><i data-lucide="star"></i></div>
+                                    <span class="desc-sm">Googleアカウントがあればすぐ使える。調べ物には必須！</span>
+                                </td>
+                                <td>
+                                    <div class="rating-stars"><i data-lucide="star" class="filled"></i><i data-lucide="star" class="filled"></i><i data-lucide="star" class="filled"></i><i data-lucide="star" class="filled"></i><i data-lucide="star" class="filled"></i></div>
+                                    <span class="desc-sm">「より複雑な仕事」をさせたい時に驚くべき実力を発揮！</span>
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+
+        <!-- Before/After & ROI シミュレーター -->
+        <section id="roi" class="roi-section scroll-reveal">
+            <div class="section-container">
+                <div class="section-header text-center">
+                    <span class="section-subtitle">Before & After / ROI</span>
+                    <h2 class="section-title">AI導入による劇的な「業務効率化」と「品質向上」</h2>
+                    <p class="section-desc">AIを使うことで、どれだけ時間が浮き、どれだけクオリティが高まるのかを体感してみましょう。</p>
+                </div>
+
+                <div class="roi-grid">
+                    <!-- ROI シミュレータ (インタラクティブ) -->
+                    <div class="roi-simulator glass-panel">
+                        <div class="simulator-header">
+                            <i data-lucide="calculator"></i>
+                            <h3>あなたの業務効率化シミュレーター</h3>
+                        </div>
+                        <p class="sim-intro">スライド作成や資料作成にかかっている「現在の時間」を入力してください。AIを使った場合の効果を自動計算します。</p>
+                        
+                        <div class="input-group">
+                            <label for="current-time-input">現在のスライド作成・資料作成時間 (分):</label>
+                            <div class="range-slider-container">
+                                <input type="range" id="current-time-input" min="30" max="360" step="15" value="180">
+                                <span class="range-value" id="current-time-display">180分</span>
+                            </div>
+                        </div>
+
+                        <div class="simulation-results">
+                            <div class="sim-card before">
+                                <div class="sim-card-badge red">BEFORE</div>
+                                <span class="sim-time" id="sim-before-time">180分</span>
+                                <span class="sim-desc">ひたすら手作業で構成を考え、デザインを調整していた時間</span>
+                            </div>
+                            <div class="sim-arrow">
+                                <i data-lucide="chevrons-right" class="arrow-icon"></i>
+                                <span class="cut-percent" id="sim-cut-percent">83% 削減</span>
+                            </div>
+                            <div class="sim-card after">
+                                <div class="sim-card-badge green">AFTER (AI活用)</div>
+                                <span class="sim-time" id="sim-after-time">30分</span>
+                                <span class="sim-desc">AIが数分で土台とスライド案を作り、最後の確認と微調整だけ！</span>
+                            </div>
+                        </div>
+
+                        <div class="saved-time-banner">
+                            <i data-lucide="clock"></i>
+                            <div>
+                                <span>浮いた時間で何ができる？</span>
+                                <strong id="saved-time-display">「毎週 約150分（2.5時間）」</strong>
+                                <span>の時間を、お客様の直接訪問や、新商品「花ござ」の企画に充てられます！</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 品質向上の価値（できなかったことができるように） -->
+                    <div class="quality-improvement-card glass-panel">
+                        <div class="quality-header">
+                            <i data-lucide="trending-up"></i>
+                            <h3>時間短縮だけじゃない！「品質向上」の真価</h3>
+                        </div>
+                        <p class="quality-intro">「できなかったことができるようになる」これこそが、中小企業や老舗店においてAIを導入する最大の価値です。</p>
+                        
+                        <div class="quality-features">
+                            <div class="q-feature-item">
+                                <div class="q-icon-box"><i data-lucide="shield-check"></i></div>
+                                <div class="q-text">
+                                    <h4>ミスゼロ・ハルシネーション対策の実現</h4>
+                                    <p>GeminiのNotebookLMを使うことで、<strong>自社の確かな資料（手順書や商品カタログ）だけをAIに学習させます。</strong>AIが嘘をつく現象（ハルシネーション）を完全に防ぎ、正確なマニュアルを爆速で作成できます。</p>
+                                </div>
+                            </div>
+                            <div class="q-feature-item">
+                                <div class="q-icon-box"><i data-lucide="code-2"></i></div>
+                                <div class="q-text">
+                                    <h4>プログラミング不要で「自社アプリ」開発</h4>
+                                    <p>Claudeの圧倒的な知性を活用し、<strong>「パソコンの特定フォルダを一瞬で整理するツール」</strong>や<strong>「業務効率化アプリ」</strong>を自分で作れるように。専門のIT業者に数百万円払う必要はありません。</p>
+                                </div>
+                            </div>
+                            <div class="q-feature-item">
+                                <div class="q-icon-box"><i data-lucide="users"></i></div>
+                                <div class="q-text">
+                                    <h4>スタッフ全員の「提案力」底上げ</h4>
+                                    <p>ChatGPTに「新人のふりをして提案を聞いてみて」「お客様が言いそうなお断りの理由を挙げて」と頼むことで、<strong>いつでも最高のロープレ・講習資料作成の壁打ち相手</strong>になってくれます。</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 畳店・卸売業ならではの具体ユースケース展示 -->
+        <section id="usecases" class="usecases-section scroll-reveal">
+            <div class="section-container">
+                <div class="section-header text-center">
+                    <span class="section-subtitle">Real Use Cases</span>
+                    <h2 class="section-title">老舗畳店の営業現場から学ぶ！AI実践レシピ</h2>
+                    <p class="section-desc">実際に営業担当が実務で活用している、すぐ真似できる具体的な仕事のやり方です。</p>
+                </div>
+
+                <div class="usecase-cards-grid">
+                    <!-- レシピ 1: ChatGPT -->
+                    <div class="usecase-card border-chatgpt">
+                        <div class="uc-header color-bg-chatgpt">
+                            <span class="uc-ai-name">ChatGPT活用法</span>
+                            <i data-lucide="message-square" class="uc-icon"></i>
+                        </div>
+                        <div class="uc-body">
+                            <span class="uc-label">【営業の提案書・講習資料の台本作り】</span>
+                            <h3 class="uc-title">「お客様に刺さる提案シナリオ」を一瞬で構築</h3>
+                            
+                            <div class="uc-scenario">
+                                <div class="sc-before">
+                                    <span class="sc-badge before-badge">Before</span>
+                                    <p>新商品の「抗ウイルス花ござ」の提案書を作る際、何をどの順番で話せば取引先の問屋様やエンドユーザー様に響くか、うんうん唸りながら数時間考えていた。</p>
+                                </div>
+                                <div class="sc-after">
+                                    <span class="sc-badge after-badge">After</span>
+                                    <p>ChatGPTに「ターゲットの悩み」と「商品の特徴」を入力するだけで、<strong>「お客様の心を掴む提案の構成案（台本）」を3分で出力。</strong>メールの文章を「より丁寧で誠実なトーンにリチェック」するのも30秒で完了！</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- レシピ 2: Gemini -->
+                    <div class="usecase-card border-gemini">
+                        <div class="uc-header color-bg-gemini">
+                            <span class="uc-ai-name">Gemini & NotebookLM活用法</span>
+                            <i data-lucide="sparkles" class="uc-icon"></i>
+                        </div>
+                        <div class="uc-body">
+                            <span class="uc-label">【リサーチ＆爆速マニュアル化】</span>
+                            <h3 class="uc-title">社内資料を放り込むだけで「爆速スライド・手順書」</h3>
+                            
+                            <div class="uc-scenario">
+                                <div class="sc-before">
+                                    <span class="sc-badge before-badge">Before</span>
+                                    <p>同業他社の事例調査や、施工マニュアルの作成。分厚い手引き書を手作業でまとめ直す必要があり、あまりの面倒さに何週間も放置されていた。</p>
+                                </div>
+                                <div class="sc-after">
+                                    <span class="sc-badge after-badge">After</span>
+                                    <p>GoogleのGeminiで競合・市場トレンドを高速検索！さらに無料ツール<strong>「NotebookLM」</strong>に自社の製品カタログや施工手順PDFを入れるだけで、<strong>嘘（ハルシネーション）のない「爆速マニュアル」や「スライド構成案」が自動で完成！</strong></p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- レシピ 3: Claude -->
+                    <div class="usecase-card border-claude">
+                        <div class="uc-header color-bg-claude">
+                            <span class="uc-ai-name">Claude活用法</span>
+                            <i data-lucide="code" class="uc-icon"></i>
+                        </div>
+                        <div class="uc-body">
+                            <span class="uc-label">【スライド作成・フォルダ整理アプリ開発】</span>
+                            <h3 class="uc-title">「ノンプログラマー」が自分で業務改善アプリを開発</h3>
+                            
+                            <div class="uc-scenario">
+                                <div class="sc-before">
+                                    <span class="sc-badge before-badge">Before</span>
+                                    <p>撮りためた「畳工事の施工前・施工後」の膨大な現場写真ファイル。名前もバラバラでフォルダ整理が追いつかず、過去の事例を探すのに毎回30分以上無駄にしていた。</p>
+                                </div>
+                                <div class="sc-after">
+                                    <span class="sc-badge after-badge">After</span>
+                                    <p>Claudeに「このルールでファイルを自動整理するWindows用の簡単なプログラムを作って」と依頼。<strong>指示通りに動くフォルダ整理ツールが10分で完成！</strong>デザイン性の高いスライド骨子作成もClaudeにおまかせ。</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 「あなたにぴったりのAIは？」1タップ簡易診断 -->
+        <section id="diagnostic" class="diagnostic-section scroll-reveal">
+            <div class="section-container">
+                <div class="section-header text-center">
+                    <span class="section-subtitle">AI Diagnostic</span>
+                    <h2 class="section-title">あなたの今日の仕事に最適なAIはどれ？</h2>
+                    <p class="section-desc">いくつかの質問に答えるだけで、今あなたが使うべき「相棒」を自動で診断します！</p>
+                </div>
+
+                <div class="diagnostic-box glass-panel">
+                    <div id="diag-question-container">
+                        <h3 class="diag-question" id="diag-q-title">Q1: 今日行う「メインの作業」は何ですか？</h3>
+                        <div class="diag-options" id="diag-options-container">
+                            <!-- JSで動的にボタンを生成します -->
+                        </div>
+                    </div>
+
+                    <div id="diag-result-container" class="diag-result-card hidden">
+                        <div class="result-celebration"><i data-lucide="award"></i></div>
+                        <h3>あなたにぴったりの相棒は…</h3>
+                        <div class="result-ai-name" id="diag-result-ai">AIの名前</div>
+                        <p class="result-reason" id="diag-result-reason">ここに理由が入ります。</p>
+                        
+                        <div class="result-action-box">
+                            <h4>💡 おすすめの最初の一歩・プロンプト</h4>
+                            <p class="prompt-text" id="diag-result-prompt">ここにコピー可能なプロンプトが入ります。</p>
+                            <button class="btn btn-outline" id="btn-copy-prompt">
+                                <i data-lucide="copy"></i>
+                                <span>この指示文（プロンプト）をコピー</span>
+                            </button>
+                        </div>
+                        
+                        <button class="btn btn-secondary mt-20" id="btn-diag-reset">
+                            <i data-lucide="rotate-ccw"></i>
+                            <span>もう一度診断する</span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- フッター -->
+    <footer class="main-footer">
+        <div class="footer-container">
+            <div class="footer-brand">
+                <span class="footer-est">創業一八五〇年</span>
+                <h4 class="footer-logo">畳表・花ござ 全国卸 / 畳工事</h4>
+                <p class="footer-desc">「日本の伝統的な暮らしに、心地よい革新を。」<br>私たちは、伝統の技を守りながら、最先端の技術で業務をスマートにし、お客様へさらなる付加価値をお届けします。</p>
+            </div>
+            <div class="footer-meta">
+                <p>&copy; 2026 創業1850年 畳表・花ござ 全国卸/畳工事 All Rights Reserved.</p>
+                <p class="footer-built-by">Presented by 営業担当 (Supported by Antigravity)</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+</html>
